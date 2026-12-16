@@ -1,3 +1,5 @@
+// Разработано Нижневартовским государственным университетом (НВГУ).
+
 import dotenv from "dotenv";
 import http from "http";
 import { promises as fs } from "fs";
