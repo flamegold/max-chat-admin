@@ -1,4 +1,4 @@
-# BotInfo · панель для чат-ботов MAX
+# Панель чатов MAX · BotInfo
 
 Список чатов, участники и администраторы, снимки состава групп, просмотр доступных сообщений и рассылки от своего бота. Панель не заменяет чат-бота и не просматривает чужие чаты.
 
@@ -9,8 +9,8 @@
 1. Скачайте проект и создайте файл настроек:
 
    ```sh
-   git clone https://github.com/flamegold/botinfo.git
-   cd botinfo
+   git clone https://github.com/flamegold/max-chat-admin.git
+   cd max-chat-admin
    cp .env.example .env
    npm ci
    ```
