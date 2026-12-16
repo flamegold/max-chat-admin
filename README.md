@@ -55,4 +55,8 @@
 
 </details>
 
+## Авторство
+
+Автор проекта: [flamegold](https://github.com/flamegold).
+
 [Лицензия MIT](LICENSE)
