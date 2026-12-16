@@ -1,0 +1,35 @@
+{
+  "name": "botinfo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "api": "node index.js",
+    "webapp:build": "vite build",
+    "webapp:preview": "vite preview --port 4173",
+    "dev": "concurrently -k -n api,ui \"PORT=3100 node index.js\" \"vite\"",
+    "start": "node index.js",
+    "test": "node --test",
+    "admin:create": "node scripts/create-admin.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "bcryptjs": "^2.4.3",
+    "busboy": "^1.6.0",
+    "dotenv": "^16.4.7",
+    "form-data": "^4.0.1",
+    "mysql2": "^3.11.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.2",
+    "concurrently": "^9.2.1",
+    "vite": "^7.3.0"
+  },
+  "version": "1.0.0",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

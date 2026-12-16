@@ -1,0 +1,11 @@
+[Unit]
+Description=Aggregate timetable activity for the BotInfo dashboard
+After=mariadb.service mysql.service
+[Service]
+Type=oneshot
+User=root
+UMask=0077
+Nice=10
+ExecStart=/usr/bin/python3 /var/lib/botinfo-schedule/snapshot.py
+TimeoutStartSec=45
+NoNewPrivileges=true

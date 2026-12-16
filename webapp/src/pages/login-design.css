@@ -1,0 +1,21 @@
+.access-page{--ac-blue:#235bd7;--ac-ink:#172644;--ac-muted:#4c5f7c;--ac-paper:#fff;min-height:100vh;min-height:100dvh;background:#eef2f8;display:grid;place-items:center;padding:clamp(16px,4.2vw,66px);color:var(--ac-ink);color-scheme:light;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.access-page *{box-sizing:border-box}.access-frame{width:min(100%,430px);border:1px solid #d5dfef;border-radius:16px;background:var(--ac-paper)}
+.access-panel{padding:clamp(22px,6vw,36px);min-width:0}
+.access-heading{display:flex;align-items:center;gap:12px;margin-bottom:23px}
+.access-heading .brandMark{flex:none;width:38px;height:38px;border-radius:10px;margin:0}
+.access-heading .brandMark svg{width:20px;height:20px}
+.access-heading h1{margin:0;color:var(--ac-ink);font:730 clamp(21px,5vw,25px)/1.16 Inter,system-ui,sans-serif;letter-spacing:-.03em}
+.access-form{display:grid;gap:13px}.access-field{display:grid;gap:7px;min-width:0;text-align:left}.access-field>span{font-weight:680;line-height:1.18;font-size:13px;color:#243859}.access-field input{width:100%;height:46px;padding:0 13px;background:white;color:var(--ac-ink);font:inherit;border:1px solid #aebed7;border-radius:8px;outline:none}.access-field input:focus{border-color:var(--ac-blue);box-shadow:0 0 0 3px #dce8ff}.access-field .access-code{min-height:50px;letter-spacing:.18em;font:650 22px/1 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.15em}.access-code::placeholder{color:#8495ad}.access-notice{margin:0 0 12px;display:flex;align-items:flex-start;gap:8px;padding:11px 12px;border-left:3px solid #6691eb;background:#e9f1ff;border-radius:4px;color:#254369;font-size:13px;line-height:1.42}.access-form .access-notice{margin:0}.access-notice svg{width:18px;height:18px;flex:none}.access-notice--error{background:#fff1ef;color:#832f26;border-left-color:#b3493c}.access-help{margin:0;color:var(--ac-muted);font-size:12px}
+.access-remember{display:grid;grid-template-columns:18px minmax(0,1fr);column-gap:10px;align-items:start;padding:9px 0;cursor:pointer}.access-remember input{appearance:auto;width:17px;height:17px;min-width:17px;min-height:17px;margin:2px 0 0;padding:0;accent-color:var(--ac-blue);justify-self:start;align-self:start}.access-remember span{font-size:13px;font-weight:600;line-height:1.35;color:var(--ac-ink)}
+.access-action{border:0;border-radius:8px;min-height:45px;padding:9px 14px;display:flex;align-items:center;justify-content:center;gap:8px;font:700 14px/1.26 Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:background .16s ease,color .16s ease;text-align:center}.access-action svg{width:18px;height:18px;flex:none}.access-action--primary{background:var(--ac-blue);color:#fff}.access-action--primary:hover:not(:disabled){background:#194ab9;color:#fff}.access-action--primary:disabled{background:#cfdbf1;color:#4a607f;cursor:default}.access-action--secondary{background:#e8effd;color:#164395}.access-action--secondary:hover:not(:disabled){background:#dce7fe}.access-action--text{color:#355277;background:transparent;padding:5px 0;min-height:34px;font-size:12px}.access-action--text:hover:not(:disabled){color:#174aab;text-decoration:underline;text-underline-offset:3px}.access-action--text:disabled{color:#566a86;cursor:default}.access-secondary{display:flex;gap:8px 14px;justify-content:space-between;align-items:center;flex-wrap:wrap}.access-action:focus-visible,.access-remember input:focus-visible{outline:2px solid #174baf;outline-offset:3px}
+@media(max-width:380px){.access-page{padding:12px}.access-panel{padding:22px 18px}.access-secondary{gap:4px 11px}}
+@media(prefers-reduced-motion:reduce){.access-action{transition:none}}
+
+
+.access-rail{display:none}
+@media(min-width:726px){
+  .access-frame{width:min(100%,865px);min-height:440px;display:grid;grid-template-columns:0.91fr 1.09fr;align-items:center;overflow:hidden}
+  .access-rail{display:grid;place-items:center;align-self:stretch;min-width:0;background:#122653;overflow:hidden}
+  .access-art{width:100%;height:auto;max-height:300px;pointer-events:none}
+  .access-panel{width:100%;max-width:455px;justify-self:center;padding:clamp(30px,5vw,47px)}
+}
